@@ -72,7 +72,7 @@ The APK file will be in: build/app/outputs/flutter-apk/app-release.apk
 - Add animations
 - Make the social buttons actually open links
 
-## Applicaton Test 
+## Applicaton Test
 https://appetize.io/app/b_pvwkvbnycb6nur67j5nox7mspy Test on appetize.io
 
 ## Author
